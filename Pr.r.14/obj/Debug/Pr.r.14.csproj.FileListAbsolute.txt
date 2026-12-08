@@ -1,7 +1,0 @@
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\bin\Debug\Pr.r.14.exe.config
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\bin\Debug\Pr.r.14.exe
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\bin\Debug\Pr.r.14.pdb
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\obj\Debug\Pr.r.14.csproj.AssemblyReference.cache
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\obj\Debug\Pr.r.14.csproj.CoreCompileInputs.cache
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\obj\Debug\Pr.r.14.exe
-D:\simss\projectssss\pr.r.14-main\pr.r.14-main\Pr.r.14\obj\Debug\Pr.r.14.pdb
